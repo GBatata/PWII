@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 2</title>
+</head>
+<body>
+    
+    <h1>Contagem de números pares</h1>
+
+    <script>
+       
+        function contarPares(vetor) {
+            //definição da função que irá contar a quantidade de números pares no array.
+            
+            let pares = [];
+            //criação de um campo vazio que guardará os valores dos números pares.
+
+            for (let i = 0; i < vetor.length; i++) {
+        
+                if (vetor[i] % 2 === 0) {
+                    pares.push(vetor[i]);
+                }
+                //percorre o array com os números (lista). Caso a divisão por 2 do número correspondente ao índice atual seja igual a 0 (par), seu valor será guardado em 'pares'.
+            }
+
+            let resposta = pares.length;  
+            return resposta;
+            // definimos a variável 'resposta' que é equivalente ao tamanho do array 'pares'.
+        }
+
+        let lista = [2, 3, 4, 7, 10];
+        console.log(contarPares(lista));
+        //criamos a lista do exemplo para testar o código.
+
+    </script>
+</body>
+</html>

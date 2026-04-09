@@ -1,0 +1,48 @@
+<html>
+	<head>
+		<title>Exercicio Brabo</title>
+	</head>
+	<body>
+		<h1>Array simples</h1>
+		<input id = "entrada">
+		<button onclick = 'adiciona()'>Adicionar elemento</button>
+		<button onclick = 'mostrar()'>Mostrar Lista</button>
+		<button onclick = 'limpeza()'>Limpar lista</button>
+		<h3 id = "j">Número de elementos: 0</h3>
+		<h1>Conteúdo do array:</h1>
+		<h2 id = "saida"></h2>
+		<style>
+			body{
+				font-family: "Arial";
+			}
+		</style>
+		<script>
+			let novoConteudo =  '';			
+			
+			let dados = [];
+			function adiciona(){
+				const input = document.getElementById("entrada").value;
+				dados.push(input);
+				console.log(dados);
+				novoConteudo += `<p>Posição ${dados.length}º : ${input}</p>`;
+				const j = document.getElementById("j").textContent = "Número de elementos: " + dados.length;
+			};
+			
+			function mostrar(){
+				document.getElementById("saida").innerHTML = novoConteudo;			
+			};
+			
+			function limpeza() {
+				dados = [];
+				novoConteudo = '';
+				document.getElementById('saida').innerHTML = '';
+				const j = document.getElementById("j").textContent = "Número de elementos: 0";
+			};
+			
+			
+			
+			
+			
+		</script>
+	</body>
+<html>
